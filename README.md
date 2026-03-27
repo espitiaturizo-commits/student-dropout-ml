@@ -24,5 +24,5 @@ This dataset simulates student dropout prediction using synthetic data.
 - dropout: Yes/No
 
 ## Data Issues
-- 5% null values introduced randomly
-- 2% outliers in first semester grade (value = 10)
+- 5% null values were introduced randomly across all variables to simulate missing data.
+- 2% outliers were introduced in the "first_semester_grade" variable by assigning extreme values (value = 10), exceeding the normal range.
